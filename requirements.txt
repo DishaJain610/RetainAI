@@ -1,0 +1,10 @@
+@"
+streamlit
+pandas
+numpy
+scikit-learn
+plotly
+joblib
+google-genai
+python-dotenv
+"@ | Set-Content requirements.txt
